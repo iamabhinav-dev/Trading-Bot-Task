@@ -1,0 +1,18 @@
+# .env contains secrets – never commit
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# Logs (keep in repo for deliverable, but ignore rotated backups)
+logs/*.log.*
+
+# IDE
+.vscode/
+.idea/
